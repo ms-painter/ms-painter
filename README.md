@@ -25,9 +25,9 @@ $\color{#4D525D}{\textsf{18+ trans man // it/he}}$
 
 $\color{#2c3340}{\textsf{< Sage ♡ 6/01/26 3}}$
 
-$\color{#ff0000}{\textsf{Decomytree uses AI art/supports Gen AI. PLEASE support real artists-}}$
+$\color{#ff0000}{\textsf{Decomytree uses AI art/supports Gen AI.}$
 
-$\color{#ff0000}{\textsf{and use Colormytree. DNI if you use Decomytree even AFTER finding out it uses GenAI slop.}}$
+$\color{#ff0000}{\textsf{DNI if you use Decomytree even AFTER finding out it uses GenAI slop.}}$
 <p>
 </th>
 </tr>
