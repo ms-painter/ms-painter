@@ -4,7 +4,7 @@
 
 <img align="center" img src="https://file.garden/ahYRwLjYvhUwGQDd/image_2026-11-26_170010702.png" width="500" height="auto">
 
-[![Typing SVG](https://typingsvg.vercel.app/api/svg?width=300&height=300&backgroundColor=%230d1117&backgroundOpacity=0&border=false&deletionBehavior=stay&lines=%5B%7B%22text%22%3A%22%E2%80%9C+I+dream+of+dreaming%22%2C%22color%22%3A%22%23d0d0d2%22%2C%22fontSize%22%3A15%2C%22typingSpeed%22%3A0.14285714285714285%2C%22lineHeight%22%3A1%7D%2C%7B%22text%22%3A%22I+dream+of+electric+sheep.+%E2%80%9D%22%2C%22color%22%3A%22%239b9b9b%22%2C%22fontSize%22%3A15%2C%22typingSpeed%22%3A0.14285714285714285%7D%5D)](https://github.com/whiteSHADOW1234/TypingSVG)
+[![Typing SVG](https://typingsvg.vercel.app/api/svg?backgroundOpacity=0&lines=%5B%7B%22text%22%3A%22%5C%22+I+dream+of+dreaming.+.+.%22%2C%22color%22%3A%22%23d0d0d2%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.06666666666666667%2C%22deleteSpeed%22%3A0.06666666666666667%7D%2C%7B%22text%22%3A%22I+dream+of+electric+sheep.+%5C%22%22%2C%22color%22%3A%22%23959490%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.06666666666666667%2C%22deleteSpeed%22%3A0.06666666666666667%7D%5D)](https://github.com/whiteSHADOW1234/TypingSVG)
 
 <img align="right" src="https://file.garden/ahYRwLjYvhUwGQDd/image_2026-11-26_185515673.png" width="260" height="auto">
 
